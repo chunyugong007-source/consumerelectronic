@@ -1,0 +1,350 @@
+{
+  "generatedAt": "2026-12-14",
+  "source": "YouTube Comments / Theme Summary（1111 版抓取，采集时间 2026-11-12）",
+  "totals": {
+    "comments": 17391,
+    "local": 2194,
+    "reference": 15197,
+    "videos": 311,
+    "localVideos": 68,
+    "keywords": 33,
+    "platform": "YouTube",
+    "market": "Nigeria"
+  },
+  "local": {
+    "total": 2194,
+    "TV": 1884,
+    "AC": 310,
+    "videos": 68,
+    "brands": {
+      "itel": 918,
+      "Hisense": 850,
+      "unknown": 344,
+      "Haier Thermocool": 82
+    },
+    "sentiment": {
+      "neu": 1406,
+      "pos": 569,
+      "neg": 219
+    },
+    "replies": 895
+  },
+  "reference": {
+    "total": 15197,
+    "TV": 7705,
+    "AC": 7492,
+    "videos": 243,
+    "brands": {
+      "Hisense": 7356,
+      "unknown": 4548,
+      "itel": 2626,
+      "Haier Thermocool": 502,
+      "Haier": 165
+    },
+    "sentiment": {
+      "neu": 9904,
+      "pos": 3967,
+      "neg": 1326
+    },
+    "replies": 6114
+  },
+  "themes": {
+    "TV": {
+      "official": {
+        "smart_features": 284,
+        "warranty_trust": 160,
+        "size_preference": 138,
+        "picture_quality": 123,
+        "negative_issue": 131,
+        "price_value": 110,
+        "delivery_installation": 60,
+        "sound_quality": 38
+      },
+      "withRule": {
+        "smart_features": 308,
+        "warranty_trust": 162,
+        "size_preference": 144,
+        "picture_quality": 126,
+        "negative_issue": 169,
+        "price_value": 140,
+        "delivery_installation": 60,
+        "sound_quality": 39
+      },
+      "globalOfficial": {
+        "smart_features": 924,
+        "warranty_trust": 189,
+        "size_preference": 781,
+        "picture_quality": 1013,
+        "negative_issue": 269,
+        "price_value": 712,
+        "delivery_installation": 260,
+        "sound_quality": 330
+      }
+    },
+    "Air conditioner": {
+      "official": {
+        "low_voltage_generator": 28,
+        "cooling_performance": 28,
+        "commercial_use": 14,
+        "power_consumption": 11,
+        "installation_kit": 10,
+        "durability_warranty": 5,
+        "room_size_fit": 8,
+        "noise": 1,
+        "negative_issue": 20
+      },
+      "withRule": {
+        "low_voltage_generator": 33,
+        "cooling_performance": 41,
+        "commercial_use": 16,
+        "power_consumption": 14,
+        "installation_kit": 16,
+        "durability_warranty": 7,
+        "room_size_fit": 8,
+        "noise": 1,
+        "negative_issue": 24
+      },
+      "globalOfficial": {
+        "low_voltage_generator": 776,
+        "cooling_performance": 739,
+        "commercial_use": 111,
+        "power_consumption": 444,
+        "installation_kit": 816,
+        "durability_warranty": 299,
+        "room_size_fit": 351,
+        "noise": 197,
+        "negative_issue": 533
+      }
+    }
+  },
+  "specs": {
+    "TV": {
+      "local": {
+        "unknown": 1062,
+        "43 inch": 716,
+        "32 inch": 67,
+        "65 inch": 24,
+        "55 inch": 13,
+        "98 inch": 2
+      },
+      "reference": {
+        "unknown": 5097,
+        "43 inch": 969,
+        "55 inch": 762,
+        "65 inch": 355,
+        "32 inch": 266,
+        "85 inch": 150,
+        "50 inch": 88,
+        "75 inch": 18
+      }
+    },
+    "Air conditioner": {
+      "local": {
+        "unknown": 217,
+        "inverter": 50,
+        "1.5HP inverter": 18,
+        "floor standing": 14,
+        "1.5HP split": 10,
+        "3.0HP inverter": 1
+      },
+      "reference": {
+        "unknown": 3266,
+        "inverter": 3039,
+        "split": 943,
+        "1.5HP": 199,
+        "floor standing": 23,
+        "1.0HP": 13,
+        "1.5HP inverter": 7,
+        "2.0HP inverter": 2
+      }
+    }
+  },
+  "themeMeta": {
+    "smart_features": {
+      "en": "Smart Features",
+      "zh": "智能系统/流媒体",
+      "type": "need"
+    },
+    "warranty_trust": {
+      "en": "Warranty & Authenticity",
+      "zh": "保修/正品",
+      "type": "pain"
+    },
+    "size_preference": {
+      "en": "Size Preference",
+      "zh": "尺寸偏好",
+      "type": "need"
+    },
+    "picture_quality": {
+      "en": "Picture Quality",
+      "zh": "画质/屏幕",
+      "type": "need"
+    },
+    "negative_issue": {
+      "en": "Negative Issues",
+      "zh": "故障/差评",
+      "type": "pain"
+    },
+    "price_value": {
+      "en": "Price & Value",
+      "zh": "价格/性价比",
+      "type": "need"
+    },
+    "delivery_installation": {
+      "en": "Delivery & Installation",
+      "zh": "配送/安装",
+      "type": "pain"
+    },
+    "sound_quality": {
+      "en": "Sound Quality",
+      "zh": "音质",
+      "type": "need"
+    },
+    "low_voltage_generator": {
+      "en": "Low Voltage & Generator",
+      "zh": "低电压/发电机",
+      "type": "need"
+    },
+    "cooling_performance": {
+      "en": "Cooling Performance",
+      "zh": "制冷",
+      "type": "need"
+    },
+    "commercial_use": {
+      "en": "Commercial Use",
+      "zh": "商用",
+      "type": "need"
+    },
+    "power_consumption": {
+      "en": "Power Consumption",
+      "zh": "耗电",
+      "type": "need"
+    },
+    "installation_kit": {
+      "en": "Installation Kit",
+      "zh": "安装套件",
+      "type": "need"
+    },
+    "durability_warranty": {
+      "en": "Durability & Warranty",
+      "zh": "耐用/保修",
+      "type": "pain"
+    },
+    "room_size_fit": {
+      "en": "Room Size Fit",
+      "zh": "空间匹配",
+      "type": "need"
+    },
+    "noise": {
+      "en": "Noise",
+      "zh": "噪音",
+      "type": "pain"
+    }
+  },
+  "themeOrder": {
+    "TV": [
+      "smart_features",
+      "warranty_trust",
+      "size_preference",
+      "picture_quality",
+      "negative_issue",
+      "price_value",
+      "delivery_installation",
+      "sound_quality"
+    ],
+    "Air conditioner": [
+      "low_voltage_generator",
+      "cooling_performance",
+      "commercial_use",
+      "power_consumption",
+      "installation_kit",
+      "durability_warranty",
+      "room_size_fit",
+      "noise",
+      "negative_issue"
+    ]
+  },
+  "topLocalVideos": [
+    {
+      "videoId": "x44KqiRkKOQ",
+      "title": "Nobody Told Me Airtel Made Android TV Boxes! Airtel Smart Router Review",
+      "author": "egboj20",
+      "url": "https://www.youtube.com/watch?v=x44KqiRkKOQ",
+      "category": "TV",
+      "comments": 300,
+      "likes": 267
+    },
+    {
+      "videoId": "IivDSmKC5g4",
+      "title": "Infinix 43 Inch TV S1 Review - Impressive?!",
+      "author": "Fisayo Fosudo",
+      "url": "https://www.youtube.com/watch?v=IivDSmKC5g4",
+      "category": "TV",
+      "comments": 300,
+      "likes": 171
+    },
+    {
+      "videoId": "mRLSrqF9d9g",
+      "title": "Fake vs Original Hisense Tv: Which one should You Buy?",
+      "author": "Ikani Tech",
+      "url": "https://www.youtube.com/watch?v=mRLSrqF9d9g",
+      "category": "TV",
+      "comments": 272,
+      "likes": 375
+    },
+    {
+      "videoId": "UtoWh7sHCdo",
+      "title": "HOW TO IDENTIFY A FAKE HISENSE TV IN NIGERIA.",
+      "author": "Ikani Tech",
+      "url": "https://www.youtube.com/watch?v=UtoWh7sHCdo",
+      "category": "TV",
+      "comments": 167,
+      "likes": 106
+    },
+    {
+      "videoId": "uuFiT5Ym4vA",
+      "title": "itel Nigeria Brand Launch",
+      "author": "itel Official",
+      "url": "https://www.youtube.com/watch?v=uuFiT5Ym4vA",
+      "category": "TV",
+      "comments": 119,
+      "likes": 94
+    },
+    {
+      "videoId": "T_mKFinhwgY",
+      "title": "Unboxing & Review of MORA 43\" VIDAA SMART TV 43D4N | Affordable Hisense & LG Alternative",
+      "author": "Eruks Teejay",
+      "url": "https://www.youtube.com/watch?v=T_mKFinhwgY",
+      "category": "TV",
+      "comments": 103,
+      "likes": 36
+    },
+    {
+      "videoId": "mpun7J1PzAY",
+      "title": "TELEVISION MARKET VLOG| I Found the Most Affordable Television Market in Lagos! Flatscreen, Smart Tv",
+      "author": "Nonye Richy",
+      "url": "https://www.youtube.com/watch?v=mpun7J1PzAY",
+      "category": "TV",
+      "comments": 91,
+      "likes": 62
+    },
+    {
+      "videoId": "6fkBQA5tr0w",
+      "title": "MY AC FROM CHINA 🇨🇳 TO NIGERIA + cost and unboxing",
+      "author": "Rhi&shyne Davids",
+      "url": "https://www.youtube.com/watch?v=6fkBQA5tr0w",
+      "category": "Air conditioner",
+      "comments": 89,
+      "likes": 20
+    }
+  ],
+  "hp2Evidence": {
+    "local": 1,
+    "reference": 64,
+    "report": {
+      "total": 62,
+      "local": 8,
+      "reference": 54
+    }
+  }
+}

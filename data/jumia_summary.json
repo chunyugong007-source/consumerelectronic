@@ -1,0 +1,255 @@
+{
+  "generatedAt": "2026-12-14",
+  "source": "Jumia Nigeria Products / Reviews（采集时间 2026-11-06）",
+  "totals": {
+    "rawListings": 366,
+    "selectedListings": 197,
+    "products": 168,
+    "productsAnalysed": 163,
+    "excluded": 5,
+    "reviews": 331,
+    "reviewsRaw": 429,
+    "brands": 2,
+    "tv": 81,
+    "ac": 87,
+    "tvAnalysed": 81,
+    "acAnalysed": 82,
+    "detailBrands": {
+      "Haier Thermocool": 38,
+      "Hisense": 125
+    }
+  },
+  "all": {
+    "products": 163,
+    "medianPrice": 485980,
+    "minPrice": 75860.0,
+    "maxPrice": 2280000.0,
+    "ratings": 1940,
+    "comments": 607,
+    "avgRating": 4.49
+  },
+  "tv": {
+    "products": 81,
+    "medianPrice": 396000,
+    "minPrice": 193000.0,
+    "maxPrice": 949000.0,
+    "ratings": 902,
+    "comments": 304,
+    "avgRating": 4.55
+  },
+  "ac": {
+    "products": 82,
+    "medianPrice": 570000,
+    "minPrice": 75860.0,
+    "maxPrice": 2280000.0,
+    "ratings": 1038,
+    "comments": 303,
+    "avgRating": 4.3
+  },
+  "brands": [
+    {
+      "brand": "Hisense",
+      "label": "Hisense",
+      "products": 127,
+      "productsAnalysed": 125,
+      "tv": 81,
+      "ac": 46,
+      "medianPrice": 455000,
+      "minPrice": 193000.0,
+      "maxPrice": 1520000.0,
+      "avgRating": 4.51,
+      "ratings": 1491,
+      "comments": 457,
+      "sizes": [
+        32,
+        40,
+        43,
+        50,
+        55,
+        58,
+        65
+      ],
+      "hps": [
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "inverter": 15,
+      "detailBrands": {
+        "Hisense": 126,
+        "Generic": 1
+      }
+    },
+    {
+      "brand": "Haier",
+      "label": "Haier / Haier Thermocool",
+      "products": 41,
+      "productsAnalysed": 38,
+      "tv": 0,
+      "ac": 41,
+      "medianPrice": 566660,
+      "minPrice": 75860.0,
+      "maxPrice": 2280000.0,
+      "avgRating": 4.3,
+      "ratings": 449,
+      "comments": 150,
+      "sizes": [],
+      "hps": [
+        1.0,
+        1.5,
+        2.0,
+        3.0
+      ],
+      "inverter": 21,
+      "detailBrands": {
+        "Haier Thermocool": 40,
+        "Generic": 1
+      }
+    }
+  ],
+  "sizes": [
+    {
+      "label": "32 inch",
+      "size": 32,
+      "products": 7,
+      "medianPrice": 294000,
+      "ratings": 26,
+      "comments": 8,
+      "avgRating": 3.4,
+      "topModel": "32A4G",
+      "topProduct": "Hisense 32”High Definition LED SMART TV With WiFi"
+    },
+    {
+      "label": "40 inch",
+      "size": 40,
+      "products": 12,
+      "medianPrice": 339000,
+      "ratings": 154,
+      "comments": 50,
+      "avgRating": 4.75,
+      "topModel": "40A4G",
+      "topProduct": "Hisense 40''Smart TV + Netflix&Youtube APP 12 Months Warranty-"
+    },
+    {
+      "label": "43 inch",
+      "size": 43,
+      "products": 23,
+      "medianPrice": 365005,
+      "ratings": 372,
+      "comments": 122,
+      "avgRating": 4.54,
+      "topModel": "43a4",
+      "topProduct": "Hisense 43''Smart TV + Netflix&Youtube APP 12 Months Warranty-43"
+    },
+    {
+      "label": "50 inch",
+      "size": 50,
+      "products": 8,
+      "medianPrice": 457000,
+      "ratings": 44,
+      "comments": 9,
+      "avgRating": 4.3,
+      "topModel": "50b7100",
+      "topProduct": "Hisense 50''Smart TV+Bluetooth,Netflix,Youtube&DSTV Now APP-"
+    },
+    {
+      "label": "55 inch",
+      "size": 55,
+      "products": 10,
+      "medianPrice": 587250,
+      "ratings": 202,
+      "comments": 78,
+      "avgRating": 4.8,
+      "topModel": "FIFA2026 / 55A6Q / HDR10",
+      "topProduct": "Hisense 55\" Inches UHD 4K SMART TV (55A6N /55A6Q) - Black + 1 Year Warranty"
+    },
+    {
+      "label": "58 inch",
+      "size": 58,
+      "products": 7,
+      "medianPrice": 603500,
+      "ratings": 54,
+      "comments": 18,
+      "avgRating": 4.72,
+      "topModel": "58a6",
+      "topProduct": "Hisense 58''Smart UHD 4K TV+Netflix,Youtube&DSTV Now APP-"
+    },
+    {
+      "label": "65 inch",
+      "size": 65,
+      "products": 12,
+      "medianPrice": 758498,
+      "ratings": 34,
+      "comments": 16,
+      "avgRating": 4.9,
+      "topModel": "HDR10 / 60HZ",
+      "topProduct": "Hisense 65''Inches Smart UHD 4K TV Netflix, Youtube & DSTV APP 2024"
+    }
+  ],
+  "hps": [
+    {
+      "label": "1.0HP",
+      "hp": 1.0,
+      "products": 34,
+      "medianPrice": 437100,
+      "ratings": 164,
+      "comments": 47,
+      "inverter": 11,
+      "avgRating": 4.62,
+      "topModel": "AS09DK / R410",
+      "topProduct": "Haier Thermocool 1HP Quantum Air Conditioner Energy Saving (HSU-09CFQE-QW01) - White + 3 Years Warranty"
+    },
+    {
+      "label": "1.5HP",
+      "hp": 1.5,
+      "products": 23,
+      "medianPrice": 496500,
+      "ratings": 870,
+      "comments": 254,
+      "inverter": 12,
+      "avgRating": 4.22,
+      "topModel": "R410A",
+      "topProduct": "Hisense 1.5HP Split Air Conditioner (AS12TG1) - White With 1 Year Warranty."
+    },
+    {
+      "label": "2.0HP",
+      "hp": 2.0,
+      "products": 18,
+      "medianPrice": 895000,
+      "ratings": 4,
+      "comments": 2,
+      "inverter": 9,
+      "avgRating": 3.75,
+      "topModel": "SPL 2HP Copper",
+      "topProduct": "Haier Thermocool 2HP Quantum Split Air Conditioner White"
+    },
+    {
+      "label": "3.0HP",
+      "hp": 3.0,
+      "products": 6,
+      "medianPrice": 1397065,
+      "ratings": 0,
+      "comments": 0,
+      "inverter": 3,
+      "avgRating": null,
+      "topModel": "N/A",
+      "topProduct": "Haier Thermocool Haier Thermocool_ 3hp Genpal Floor Standing Inverter Air Conditioner"
+    }
+  ],
+  "ratingDist": {
+    "5": 241,
+    "1": 12,
+    "3": 10,
+    "4": 57,
+    "2": 11
+  },
+  "reviewByCat": {
+    "Air conditioner": 111,
+    "TV": 220
+  },
+  "report": {
+    "sizeNote": "报告口径：43 寸核心商品 24 个 / ratings 384 / comments 123；32 寸 7 个 / ₦294,000 / ratings 26 / comments 8。本站数字直接由 Products 表按字段聚合，与报告口径存在小幅差异（报告对核心商品做了额外筛选）。",
+    "hpNote": "报告口径：1.5P 核心商品 23 个 / 中位价 ₦496,500 / ratings 870 / comments 254；2.0P 18 个 / ₦895,000 / ratings 4 / comments 2。"
+  }
+}

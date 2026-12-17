@@ -1,0 +1,518 @@
+[
+  {
+    "id": "tv-43-mainstream",
+    "category": "TV",
+    "name": "43\" Smart Mainstream Hero",
+    "nameZh": "43 英寸智能主力机型",
+    "priority": "High",
+    "priorityBasis": "需求侧：本地主样本中 43 寸相关评论 716 条，是 TV 尺寸讨论的绝对中心；Size Preference 主题 138 条。供给侧：Jumia 43 寸商品 23 个、ratings 372、comments 122，为全尺寸最高，说明该价位带是真实交易最集中的货架。双侧信号同时最强，故定为 High。",
+    "background": "尼日利亚电视市场的主流换机预算集中在 43 寸段，Jumia 43 寸商品数量与用户互动量均为全尺寸第一，YouTube 本地讨论也高度集中在 43 寸真假辨别与价格询价。",
+    "userNeeds": [
+      "43 寸是入门黄金尺寸，用户明确以 43 寸作为第一台智能电视",
+      "必须原生支持 Netflix / YouTube，并兼容本地流媒体与移动热点网络",
+      "要能一眼辨别正品：开机界面、按键、遥控器、机身标签"
+    ],
+    "painPoints": [
+      "假货焦虑是最大痛点，Warranty & Authenticity 主题 160 条",
+      "门店同型号价差可达 40%，价格不透明",
+      "故障/差评主题 131 条，集中在开机画面异常与卡死"
+    ],
+    "supply": "Jumia 43 寸在售 23 个商品，中位价 ₦365,005，代表机型 43a4；Hisense 以 Smart + Netflix/YouTube + Warranty 打包标题占位，形成完整购买理由。",
+    "recommendation": [
+      "以 43 寸作为主力起量 SKU，配置 4K/FHD + 全开放 Android/Google TV（可自由安装本地流媒体）",
+      "首屏卖点固定为：正品验真、Netflix/YouTube 已认证、弱网优化、12 个月保修",
+      "随机附防伪卡 + 扫码验真，直击假货焦虑",
+      "价格锚定 ₦330k–₦370k 区间，与 Hisense 43 寸主销价位对齐"
+    ],
+    "evidence": [
+      {
+        "label": "本地 43 寸相关评论",
+        "value": "716 条",
+        "source": "YouTube Comments · 主样本 · 规格识别=43 inch"
+      },
+      {
+        "label": "43 寸 Jumia 商品 / ratings / comments",
+        "value": "23 / 372 / 122",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "43 寸中位价",
+        "value": "₦365,005",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "报告结论",
+        "value": "43 寸是主力起量尺寸，货架、价格和互动信号都最强",
+        "source": "Jumia 分析报告 第 2 章"
+      }
+    ],
+    "sources": [
+      "YouTube VOC 报告 1.1",
+      "Jumia 分析报告 2.1–2.2",
+      "YouTube Comments（主样本）",
+      "Jumia Products"
+    ],
+    "filters": {
+      "category": "TV",
+      "size": 43,
+      "themes": [
+        "smart_features",
+        "size_preference",
+        "warranty_trust"
+      ]
+    }
+  },
+  {
+    "id": "tv-55-upgrade",
+    "category": "TV",
+    "name": "55\" Upgrade Tier",
+    "nameZh": "55 英寸升级档",
+    "priority": "High",
+    "priorityBasis": "供给侧：55 寸商品仅 10 个，但 ratings 202、comments 78，互动强度仅次于 43 寸，明显高于 50 寸（ratings 44 / comments 9）与 65 寸（ratings 34 / comments 16）；中位价 ₦587,250 支撑更高毛利。需求侧：本地 55 寸讨论 13 条，属升级需求但样本量偏小，因此判断依据以供给互动信号为主。综合定为 High（升级投入优先级高，但需以 43 寸起量为前提）。",
+    "background": "43 寸以上需要选一个重点尺寸。Jumia 数据显示 55 寸的用户互动显著强于 50 寸和 65 寸，价格位于中位，是升级需求最真实的落点。",
+    "userNeeds": [
+      "中产家庭客厅升级，追求更大画面但不愿进入 65 寸高价区",
+      "同样要求智能系统与流媒体完整可用",
+      "对画质有基础期待，但不为 4K 参数付溢价"
+    ],
+    "painPoints": [
+      "本地 4K 片源不足，用户质疑 4K 相对 FHD 的实际价值",
+      "升级尺寸后对画质/运动处理的容忍度更低",
+      "售后与安装（挂墙）需求随尺寸上升"
+    ],
+    "supply": "Jumia 55 寸在售 10 个商品，中位价 ₦587,250，代表机型 FIFA2026 / 55A6Q / HDR10；Hisense 以 55A6N 等 4K 智能机型占位，价格带 ₦485k 左右。",
+    "recommendation": [
+      "55 寸定位升级利润款，配置 4K + 高亮度面板 + 运动补偿",
+      "营销改用本地高频内容（体育直播、YouTube、本地剧集）做画质对比，而非堆参数",
+      "提供官方挂墙安装服务包，解决大尺寸安装顾虑",
+      "与 43 寸形成价差梯度，避免自我蚕食"
+    ],
+    "evidence": [
+      {
+        "label": "55 寸 Jumia 商品 / ratings / comments",
+        "value": "10 / 202 / 78",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "50 寸 vs 65 寸 ratings",
+        "value": "44 / 34",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "55 寸中位价",
+        "value": "₦587,250",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "本地 55 寸评论样本",
+        "value": "13 条（样本偏小）",
+        "source": "YouTube Comments · 主样本"
+      }
+    ],
+    "sources": [
+      "Jumia 分析报告 2.2",
+      "YouTube Comments（主样本）",
+      "Jumia Products"
+    ],
+    "filters": {
+      "category": "TV",
+      "size": 55,
+      "themes": [
+        "size_preference",
+        "picture_quality"
+      ]
+    }
+  },
+  {
+    "id": "tv-50-bridge",
+    "category": "TV",
+    "name": "50\" Price Bridge",
+    "nameZh": "50 英寸价格过渡位",
+    "priority": "Medium",
+    "priorityBasis": "供给侧：50 寸商品 8 个、ratings 44、comments 9，互动量仅为 43 寸的 1/8 左右，中位价 ₦457,000 与 55 寸价差有限。需求信号不足以支撑独立主推，但可作为价格梯度补位，故定为 Medium。",
+    "background": "50 寸处于 43 寸与 55 寸之间，价格已接近 55 寸但用户验证明显偏弱，属于典型的过渡尺寸。",
+    "userNeeds": [
+      "预算不够 55 寸、又希望明显大于 43 寸的用户",
+      "对价格高度敏感，倾向在促销节点决策"
+    ],
+    "painPoints": [
+      "与 55 寸价差不够，用户容易直接跳到 55 寸",
+      "货架曝光与评价积累不足，缺少社会证明"
+    ],
+    "supply": "Jumia 50 寸在售 8 个商品，中位价 ₦457,000，ratings 合计仅 44。",
+    "recommendation": [
+      "仅在供应价能明显低于 55 寸时上线，作为价格台阶",
+      "不单独投放资源，跟随 43 寸主推位做关联推荐",
+      "若价差不足 8%，建议直接放弃该尺寸"
+    ],
+    "evidence": [
+      {
+        "label": "50 寸商品 / ratings / comments",
+        "value": "8 / 44 / 9",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "50 寸中位价 vs 55 寸",
+        "value": "₦457,000 vs ₦587,250",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "报告结论",
+        "value": "50 寸作为价格过渡，前提是供应价足够接近 43/55",
+        "source": "Jumia 分析报告 2.2"
+      }
+    ],
+    "sources": [
+      "Jumia 分析报告 2.2",
+      "Jumia Products"
+    ],
+    "filters": {
+      "category": "TV",
+      "size": 50,
+      "themes": [
+        "price_value"
+      ]
+    }
+  },
+  {
+    "id": "tv-32-defense",
+    "category": "TV",
+    "name": "32\" Entry Defense SKU",
+    "nameZh": "32 英寸低价防守位",
+    "priority": "Low",
+    "priorityBasis": "供给侧：32 寸商品 7 个、ratings 26、comments 8，三项均为全尺寸最低；中位价 ₦294,000。需求侧本地 32 寸评论仅 67 条。投入产出比最低，故定为 Low，仅保留低价防守。",
+    "background": "32 寸仍有市场，但已不是主流需求集中点。报告明确建议从主推位下架，只保留低价防守 SKU。",
+    "userNeeds": [
+      "极致预算用户的第二台/卧室机",
+      "线下渠道低价引流"
+    ],
+    "painPoints": [
+      "利润空间被山寨机压缩",
+      "用户对 32 寸的智能体验期待低，复购与口碑贡献弱"
+    ],
+    "supply": "Jumia 32 寸在售 7 个商品，中位价 ₦294,000，ratings 26、comments 8。",
+    "recommendation": [
+      "保留 1 个低价 SKU 用于线下引流与价格防守",
+      "不投入内容与达人资源",
+      "以功能极简、成本最优为设计目标"
+    ],
+    "evidence": [
+      {
+        "label": "32 寸商品 / ratings / comments",
+        "value": "7 / 26 / 8",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "本地 32 寸评论",
+        "value": "67 条",
+        "source": "YouTube Comments · 主样本"
+      },
+      {
+        "label": "报告结论",
+        "value": "不建议完全下架，但应从主推位下架，只保留低价防守 SKU",
+        "source": "Jumia 分析报告 2.2"
+      }
+    ],
+    "sources": [
+      "Jumia 分析报告 2.2",
+      "Jumia Products"
+    ],
+    "filters": {
+      "category": "TV",
+      "size": 32,
+      "themes": [
+        "price_value"
+      ]
+    }
+  },
+  {
+    "id": "tv-smart-os",
+    "category": "TV",
+    "name": "Open Smart OS + Local Streaming",
+    "nameZh": "开放智能系统与本地流媒体兼容",
+    "priority": "High",
+    "priorityBasis": "需求侧：Smart Features 是本地 TV 第一大主题，284 条，高于画质（123 条）与价格（110 条）。用户具体抱怨集中在 VIDAA 封闭系统无法安装本地流媒体、特定版本 Netflix、第三方 Wi-Fi 热点连接不稳。这是可被产品直接解决、且竞品未解决的需求，故定为 High。",
+    "background": "尼日利亚用户把电视当大件家电而非消费电子：先问“是不是智能机、能不能装我要的 App”，再问画质。封闭系统与弱网环境是当前最大的体验缺口。",
+    "userNeeds": [
+      "可自由安装本地流媒体与第三方 App",
+      "Netflix / YouTube 官方认证，版本可正常更新",
+      "在移动热点、第三方路由器等弱网环境下稳定连接"
+    ],
+    "painPoints": [
+      "VIDAA 等封闭系统限制安装，用户明确表达不满",
+      "Wi-Fi 连接不稳定、热点兼容差是高频吐槽",
+      "系统卡顿、开机画面异常被误认为假货"
+    ],
+    "supply": "Hisense 主销机型以 VIDAA 为主，商品标题普遍标注 Smart / Netflix / YouTube；Jumia TV 商品中 Smart TV 标注 79 个，但系统开放度在标题层面不可见，用户只能靠评测视频判断。",
+    "recommendation": [
+      "采用开放 Android/Google TV，保证可侧载本地流媒体",
+      "完成 Netflix/YouTube 官方认证并在包装与详情页明示",
+      "针对 2.4GHz 弱网与热点共享做连接稳定性优化，作为可传播卖点",
+      "把“能装、能连、能更新”做成三段式首屏卖点"
+    ],
+    "evidence": [
+      {
+        "label": "Smart Features 主题声量",
+        "value": "284 条（本地 TV 第一）",
+        "source": "YouTube Comments · 主样本 · 命中主题"
+      },
+      {
+        "label": "画质主题对比",
+        "value": "123 条",
+        "source": "YouTube Comments · 主样本 · 命中主题"
+      },
+      {
+        "label": "报告结论",
+        "value": "用户对是否智能机的关注优先级远高于画质、音质等传统硬件指标",
+        "source": "YouTube VOC 报告 1.1"
+      }
+    ],
+    "sources": [
+      "YouTube VOC 报告 1.1（智能功能解析）",
+      "YouTube Comments（主样本）",
+      "Jumia Products"
+    ],
+    "filters": {
+      "category": "TV",
+      "themes": [
+        "smart_features"
+      ]
+    }
+  },
+  {
+    "id": "tv-authenticity",
+    "category": "TV",
+    "name": "Authenticity & Warranty Trust",
+    "nameZh": "正品验真与保修信任",
+    "priority": "High",
+    "priorityBasis": "需求侧：Warranty & Authenticity 为本地 TV 第二大主题，160 条，占本地 TV 评论的 8.5%；报告指出全球样本该主题占比仅 4.2%，本地为其 2 倍以上，属尼日利亚独有痛点。故障/差评 131 条中大量与“疑似假货”相关。痛点强、可被渠道与产品同时解决，故定为 High。",
+    "background": "Hisense 因价格亲民、销量大，成为假货重灾区。用户购买前会专门搜索“如何辨别 Hisense 真假”，在评论区核对开机界面、按键位置、遥控器做工与机身标签。",
+    "userNeeds": [
+      "下单前能确认是正品",
+      "有官方授权渠道与可验证的防伪手段",
+      "明确的保修承诺与可落地的售后网点"
+    ],
+    "painPoints": [
+      "开机显示非官方界面即被怀疑是假货",
+      "电商平台出现非原装货，用户对渠道信任度低",
+      "门店同型号价差 40%，安装师傅还会反向加剧假货焦虑"
+    ],
+    "supply": "Jumia 侧 Hisense / Haier 官方店铺商品占比高，但商品页缺少防伪与授权信息；用户只能依赖 YouTube 评测视频做判断。",
+    "recommendation": [
+      "整机防伪：一机一码 + 扫码验真 + 官方查询入口",
+      "包装内附中文/英文双语验真卡与授权门店清单",
+      "把保修条款前置到详情页首屏，并标注本地服务网点数量",
+      "与平台联合打标“官方授权”，减少比价焦虑"
+    ],
+    "evidence": [
+      {
+        "label": "Warranty & Authenticity 声量",
+        "value": "160 条",
+        "source": "YouTube Comments · 主样本 · 命中主题"
+      },
+      {
+        "label": "全球样本同主题占比",
+        "value": "4.2%（本地为其 2 倍以上）",
+        "source": "YouTube VOC 报告 3.1"
+      },
+      {
+        "label": "Negative Issues 声量",
+        "value": "131 条",
+        "source": "YouTube Comments · 主样本 · 命中主题"
+      }
+    ],
+    "sources": [
+      "YouTube VOC 报告 1.1（保修/正品解析）",
+      "YouTube VOC 报告 3.1",
+      "YouTube Comments（主样本）"
+    ],
+    "filters": {
+      "category": "TV",
+      "themes": [
+        "warranty_trust",
+        "negative_issue"
+      ]
+    }
+  },
+  {
+    "id": "ac-15-inverter",
+    "category": "Air conditioner",
+    "name": "1.5HP Low-Voltage Inverter",
+    "nameZh": "1.5HP 低压适配变频机",
+    "priority": "High",
+    "priorityBasis": "双侧验证最强：需求侧 Low Voltage & Generator 为本地 AC 第一大主题（28 条），Cooling Performance 同为 28 条；供给侧 1.5HP 商品 23 个、ratings 870、comments 254，是 AC 全规格中用户验证最强的档位（1.0HP ratings 仅 164）。故定为 High。",
+    "background": "尼日利亚电网不稳、燃油发电机与太阳能逆变器普及，空调第一道门槛不是制冷而是“带不带得动”。1.5HP 变频是家庭主流，也是 Jumia 上评价与评论积累最厚的档位。",
+    "userNeeds": [
+      "能在低电压（约 160V）与发电机/太阳能逆变器下稳定启动",
+      "压缩机启动浪涌小，不跳闸",
+      "制冷快、耗电可控，适配 12–20㎡ 卧室/客厅"
+    ],
+    "painPoints": [
+      "定频机型启动浪涌大，逆变器过载跳闸",
+      "电压波动损坏变频 PCB 主板，维修成本高（Negative Issues 20 条）",
+      "安装套件不含铜管/支架，需额外付费"
+    ],
+    "supply": "Jumia 1.5HP 在售 23 个商品，其中变频 12 个，中位价 ₦496,500；代表机型 R410A。LG GenCool、Hisense Energy Pro、Haier GenPAL 已形成低压心智。",
+    "recommendation": [
+      "宽压设计（160V 起机）+ 软启动，明确标注可带 kVA 范围",
+      "随机附安装套件（铜管/支架），把“包安装”做成总成本优势",
+      "主板防护与本地备件供应作为售后承诺写入详情页",
+      "主打“发电机带得动”的场景化内容，而非堆参数"
+    ],
+    "evidence": [
+      {
+        "label": "Low Voltage & Generator 声量",
+        "value": "28 条（本地 AC 第一）",
+        "source": "YouTube Comments · 主样本 · 命中主题"
+      },
+      {
+        "label": "1.5HP 商品 / ratings / comments",
+        "value": "23 / 870 / 254",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "1.0HP ratings 对比",
+        "value": "164",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "报告结论",
+        "value": "1.5P 是当前最有用户验证的规格，应继续做家用主轴",
+        "source": "Jumia 分析报告 3.1"
+      }
+    ],
+    "sources": [
+      "YouTube VOC 报告 1.2",
+      "Jumia 分析报告 3.1",
+      "YouTube Comments（主样本）",
+      "Jumia Products"
+    ],
+    "filters": {
+      "category": "Air conditioner",
+      "hp": 1.5,
+      "themes": [
+        "low_voltage_generator",
+        "cooling_performance",
+        "power_consumption"
+      ]
+    }
+  },
+  {
+    "id": "ac-20-commercial",
+    "category": "Air conditioner",
+    "name": "2.0HP Small Commercial & Large Space",
+    "nameZh": "2.0HP 小商用与大空间",
+    "priority": "Medium",
+    "priorityBasis": "证据不足，谨慎定级：2.0HP 在 Jumia 有 18 个商品、中位价 ₦895,000，但 ratings 仅 4、comments 仅 2；YouTube 直接 2.0HP 评论本地仅 1 条（报告口径 8 条），参考市场 64 条。需求方向（商用/大空间）由 Commercial Use 主题 14 条与报告结论支撑，但缺少直接成交验证，故定为 Medium 并标注证据不足。",
+    "background": "2.0HP 在公开电商渠道尚未形成强消费者验证，但空调评论中反复出现店铺、办公室、大空间场景需求，以及“发电机能不能带 2HP”的追问，指向小商用是更合理的落点。",
+    "userNeeds": [
+      "店铺/办公室/大客厅快速降温，连续运行稳定",
+      "适配发电机与稳压器（用户反复询问 6.5kVA 能否带动 2HP）",
+      "耐用、少维修，能承受长时间运行"
+    ],
+    "painPoints": [
+      "2.0HP 定频启动浪涌更大，对发电机要求更高",
+      "高价机型一旦交付故障，负面被放大（Hisense 2HP 立柜 1 星差评：到货即故障）",
+      "变频款制冷被认为不如定频，夜间制冷偏弱",
+      "参考市场存在冷量虚标（标称 2Ton 实测 1.7–1.8 匹）质疑"
+    ],
+    "supply": "Jumia 2.0HP 在售 18 个商品（变频 9 个），中位价 ₦895,000，但 ratings 合计仅 4、comments 2，货架有供给、成交验证几乎为空。",
+    "recommendation": [
+      "不按家用升级款泛推，转为小商用/大空间场景方案（含安装与用电适配）",
+      "提供发电机/稳压器适配对照表（kVA 建议），降低购买决策门槛",
+      "强化交付验收与售后响应，避免高价机型故障放大口碑风险",
+      "先用小批量验证 2.0HP 商用场景，再决定是否放量"
+    ],
+    "evidence": [
+      {
+        "label": "2.0HP 商品 / ratings / comments",
+        "value": "18 / 4 / 2",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "2.0HP 中位价",
+        "value": "₦895,000",
+        "source": "Jumia Products 聚合"
+      },
+      {
+        "label": "2.0HP 直接评论（本地 / 参考）",
+        "value": "1 / 64 条",
+        "source": "YouTube Comments · 文本+规格匹配"
+      },
+      {
+        "label": "报告口径",
+        "value": "2.0HP 共 62 条评论，其中尼日利亚 8 条、其他地区 54 条",
+        "source": "YouTube VOC 报告 第二章"
+      },
+      {
+        "label": "Commercial Use 主题",
+        "value": "14 条",
+        "source": "YouTube Comments · 主样本 · 命中主题"
+      }
+    ],
+    "sources": [
+      "YouTube VOC 报告 第二章",
+      "Jumia 分析报告 第 3 章",
+      "YouTube Comments（主样本）",
+      "Jumia Products"
+    ],
+    "filters": {
+      "category": "Air conditioner",
+      "hp": 2.0,
+      "themes": [
+        "commercial_use",
+        "low_voltage_generator",
+        "durability_warranty"
+      ]
+    }
+  },
+  {
+    "id": "ac-install-kit",
+    "category": "Air conditioner",
+    "name": "Bundle Installation Kit & Service",
+    "nameZh": "包安装与套件捆绑",
+    "priority": "Medium",
+    "priorityBasis": "需求侧：Installation Kit 主题 10 条，且报告指出 Jumia 差评集中在 no installation kit、配件不全、额外花钱；同时安装相关差评在 14 条相关评论中占 5 条低分。痛点明确、可通过包装与定价直接解决，但影响的是转化而非新品类本身，故定为 Medium。",
+    "background": "尼日利亚用户大量自行找散工甚至 DIY 安装，对出厂是否带冷媒、冷媒型号（R410A/R32/R290）、铜管长度高度关注；缺件直接导致差评。",
+    "userNeeds": [
+      "出厂标配安装套件（铜管、支架、排水管）",
+      "明确冷媒类型与是否已充注",
+      "可选的官方安装服务，价格透明"
+    ],
+    "painPoints": [
+      "“不含安装套件，需要自己买”是高频 1 星理由",
+      "散工安装不规范导致制冷变差、漏水",
+      "额外配件费用让总价不可预期"
+    ],
+    "supply": "Jumia 商品标题中部分机型已标注 + Installation Kit（如 Haier Thermocool HSU-09SPW1），但套件内容与冷媒信息在详情页普遍缺失。",
+    "recommendation": [
+      "整机 + 标准安装套件一体化定价，详情页写明包含项",
+      "标注冷媒类型与充注量，提供安装视频/图文",
+      "与本地安装服务商合作，提供官方安装包",
+      "把“一次到位、无额外费用”做成价格对比卖点"
+    ],
+    "evidence": [
+      {
+        "label": "Installation Kit 主题",
+        "value": "10 条",
+        "source": "YouTube Comments · 主样本 · 命中主题"
+      },
+      {
+        "label": "报告结论",
+        "value": "安装/配件相关评论 14 条，其中 5 条为低分；“包安装”是降低购买阻力的核心卖点",
+        "source": "Jumia 分析报告 3.2"
+      }
+    ],
+    "sources": [
+      "Jumia 分析报告 3.2",
+      "YouTube VOC 报告 1.2（安装规范）",
+      "YouTube Comments（主样本）"
+    ],
+    "filters": {
+      "category": "Air conditioner",
+      "themes": [
+        "installation_kit"
+      ]
+    }
+  }
+]

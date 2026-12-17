@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NovaPulse — New Category Opportunity Radar</title>
+<meta name="description" content="NovaPulse V1.0 — Nigeria consumer electronics new category opportunity radar: YouTube VOC, Jumia competitor shelf and product opportunities." />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b2545'/><text x='50' y='68' font-size='54' font-family='Helvetica' font-weight='bold' fill='%230f9d8b' text-anchor='middle'>N</text></svg>" />
+</head>
+<body>
+<div class="app">
+
+  <!-- ------------------------------------------------------------ sidebar -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark">
+        <div class="brand-logo">N</div>
+        <div>
+          <div class="brand-name">NovaPulse</div>
+          <div class="brand-sub">Opportunity Radar</div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="nav" id="nav">
+      <div class="nav-label">Analysis</div>
+      <a class="nav-item active" data-view="radar" href="#radar">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.2"/><path d="M12 3v2.4M12 18.6V21M3 12h2.4M18.6 12H21"/></svg>
+        <span>Opportunity Radar</span>
+      </a>
+      <a class="nav-item" data-view="voice" href="#voice">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16M4 12h10M4 18h13"/><circle cx="18" cy="12" r="2.2"/><circle cx="19.5" cy="18" r="2.2"/></svg>
+        <span>User Voice</span>
+      </a>
+      <a class="nav-item" data-view="shelf" href="#shelf">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="8" height="6" rx="1.5"/><rect x="14" y="14" width="7" height="6" rx="1.5"/></svg>
+        <span>Competitor Shelf</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div><b>Market</b> · Nigeria</div>
+      <div><b>Sources</b> · YouTube VOC + Jumia</div>
+      <div><b>Collected</b> · 2026-11-12 / 11-06</div>
+    </div>
+  </aside>
+
+  <!-- ------------------------------------------------------------ main -->
+  <div class="main">
+
+    <header class="topbar">
+      <div class="search-wrap">
+        <div class="search-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6b7c93" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21"/></svg>
+          <input id="globalSearch" type="search" autocomplete="off"
+                 placeholder="Search products, user needs, pain points, brands..." />
+          <span class="search-kbd">/</span>
+        </div>
+        <div class="search-panel" id="searchPanel"></div>
+      </div>
+      <div class="topbar-right">
+        <span class="pill"><span class="dot"></span> Nigeria · Jumia + YouTube</span>
+        <span class="pill ghost">V1.0</span>
+      </div>
+    </header>
+
+    <main class="content">
+
+      <!-- ============================================================ RADAR -->
+      <section class="view active" id="view-radar">
+        <div class="page-head">
+          <h1>New Category Opportunity Radar</h1>
+          <p>Which product directions are worth building, and what exactly should we build? Opportunities are derived from Nigeria YouTube user voice (local main sample) and Jumia competitor supply — not from AI scoring.</p>
+        </div>
+
+        <div class="kpi-grid" id="radarKpi"></div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>Category Opportunities</h2>
+            <span class="hint">Click a category to inspect the underlying opportunity set</span>
+          </div>
+          <div class="grid-2" id="catCards"></div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>Core Opportunity Analysis</h2>
+            <span class="hint">Size ladder = Jumia supply signal · theme volume = YouTube local main sample</span>
+          </div>
+          <div class="split-58">
+            <div class="card">
+              <div class="card-head">
+                <h3>Television · size ladder</h3>
+                <span class="sub">Jumia TV products by size</span>
+              </div>
+              <div class="card-body">
+                <div id="tvLadderChart" class="chart"></div>
+              </div>
+              <div class="card-body" style="padding-top:0" id="tvLadderNotes"></div>
+            </div>
+            <div class="card">
+              <div class="card-head">
+                <h3>Air Conditioner · capacity ladder</h3>
+                <span class="sub">Jumia AC products by HP</span>
+              </div>
+              <div class="card-body">
+                <div id="acLadderChart" class="chart"></div>
+              </div>
+              <div class="card-body" style="padding-top:0" id="acLadderNotes"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>Opportunity Detail</h2>
+            <span class="hint" id="oppCountHint"></span>
+          </div>
+          <div class="filter-bar" style="border:1px solid var(--line);border-radius:10px;margin-bottom:12px">
+            <div class="seg" id="oppCatSeg">
+              <button class="on" data-cat="all">All</button>
+              <button data-cat="TV">Television</button>
+              <button data-cat="Air conditioner">Air Conditioner</button>
+            </div>
+            <div class="seg" id="oppPriSeg">
+              <button class="on" data-pri="all">All priority</button>
+              <button data-pri="High">High</button>
+              <button data-pri="Medium">Medium</button>
+              <button data-pri="Low">Low</button>
+            </div>
+            <span class="hint" style="margin-left:auto">Priority is justified by explicit evidence, not a score</span>
+          </div>
+          <div class="opp-grid" id="oppGrid"></div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>Data &amp; Method</h2>
+            <span class="hint">How every number on this site is produced</span>
+          </div>
+          <div class="grid-3">
+            <div class="card pad">
+              <div class="kpi-label" style="margin-bottom:8px">Sources</div>
+              <div style="font-size:12.4px;color:var(--ink-2);line-height:1.75">
+                <b>YouTube VOC report</b> — Nigeria TV &amp; 2.0HP AC user feedback<br/>
+                <b>Jumia analysis report</b> — TV &amp; 2.0HP AC shelf study<br/>
+                <b>Raw data</b> — YouTube comments 17,391 rows / Jumia 366 listings, 429 reviews<br/>
+                <span style="color:var(--muted)">Collected 2026-11-12 (YouTube) and 2026-11-06 (Jumia).</span>
+              </div>
+            </div>
+            <div class="card pad">
+              <div class="kpi-label" style="margin-bottom:8px">Sample discipline</div>
+              <div style="font-size:12.4px;color:var(--ink-2);line-height:1.75">
+                <b>Local main sample</b> (样本层级 = 主样本) = 2,194 comments, the only basis for Nigeria demand numbers.<br/>
+                <b>Global reference</b> = 15,197 comments, shown separately and never merged.<br/>
+                Duplicate uploads are counted once; Jumia raw listings are not treated as products.
+              </div>
+            </div>
+            <div class="card pad">
+              <div class="kpi-label" style="margin-bottom:8px">What we do not claim</div>
+              <div style="font-size:12.4px;color:var(--ink-2);line-height:1.75">
+                No AI scoring: priority is argued from counts and price/rating signals.<br/>
+                2.0HP has thin direct evidence (18 SKUs / 4 ratings; 8 local comments) and is flagged as such.<br/>
+                Sentiment and untagged themes are keyword-rule results, marked in the UI. Missing values show N/A.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ VOICE -->
+      <section class="view" id="view-voice">
+        <div class="page-head">
+          <h1>User Voice — What users actually need</h1>
+          <p>Nigeria YouTube comments and replies. Statistics below use the <b>local main sample</b> (样本层级 = 主样本) only. The global reference sample is shown separately and never mixed into local numbers.</p>
+        </div>
+
+        <div id="voiceBanner"></div>
+
+        <div class="section" style="margin-top:14px">
+          <div class="section-head">
+            <h2>Voice Overview</h2>
+            <div class="seg" id="tierSeg">
+              <button class="on" data-tier="local">Nigeria main sample</button>
+              <button data-tier="reference">Global reference</button>
+            </div>
+          </div>
+          <div class="kpi-grid six" id="voiceKpi"></div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>User Needs &amp; Pain Points</h2>
+            <span class="hint" id="themeChartHint"></span>
+          </div>
+          <div class="split-58">
+            <div class="card">
+              <div class="card-head">
+                <h3>Theme ranking</h3>
+                <div class="seg" id="themeCatSeg">
+                  <button class="on" data-cat="TV">TV</button>
+                  <button data-cat="Air conditioner">AC</button>
+                </div>
+              </div>
+              <div class="card-body">
+                <div id="themeChart" class="chart tall"></div>
+                <div class="note" id="themeNote"></div>
+              </div>
+            </div>
+            <div>
+              <div class="card" style="margin-bottom:14px">
+                <div class="card-head"><h3>Sentiment split</h3><span class="sub">keyword rule</span></div>
+                <div class="card-body"><div id="sentChart" class="chart short"></div></div>
+              </div>
+              <div class="card">
+                <div class="card-head"><h3>Brand share of voice</h3><span class="sub">comments</span></div>
+                <div class="card-body"><div id="brandChart" class="chart short"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>User Voice Highlights</h2>
+            <span class="hint">Real comments only — original text + translation</span>
+          </div>
+          <div class="quote-grid" id="quoteGrid"></div>
+        </div>
+
+        <div class="section" id="cmtSection">
+          <div class="section-head">
+            <h2>Comment Explorer</h2>
+            <span class="hint" id="cmtHint"></span>
+          </div>
+          <div class="card">
+            <div class="filter-bar" id="cmtFilters">
+              <select class="sel" id="fCat"></select>
+              <select class="sel" id="fBrand"></select>
+              <select class="sel" id="fSpec"></select>
+              <select class="sel" id="fNeed"></select>
+              <select class="sel" id="fPain"></select>
+              <select class="sel" id="fSent"></select>
+              <input class="inp grow" id="fKw" placeholder="Search comment text / translation..." />
+              <select class="sel" id="fSort">
+                <option value="likes">Sort: most liked</option>
+                <option value="recent">Sort: newest first</option>
+              </select>
+              <button class="btn sm" id="fReset">Reset</button>
+            </div>
+            <div class="table-wrap">
+              <table class="data cmt-table">
+                <thead>
+                  <tr>
+                    <th>Category</th>
+                    <th>Brand</th>
+                    <th>Spec</th>
+                    <th>Comment</th>
+                    <th>Sentiment</th>
+                    <th>Needs / Pain tags</th>
+                    <th class="num">Likes</th>
+                    <th>Video</th>
+                  </tr>
+                </thead>
+                <tbody id="cmtBody"></tbody>
+              </table>
+            </div>
+            <div class="pager" id="cmtPager"></div>
+            <div style="padding:0 16px 14px">
+              <div class="note">
+                <span><b>Sentiment</b> is derived by keyword rules (not human annotation). <b>Tags</b> come from the original “命中主题” field; comments without labels get rule-based tags marked with a dashed border. Translation is machine-generated for the local sample.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================ SHELF -->
+      <section class="view" id="view-shelf">
+        <div class="page-head">
+          <h1>Competitor Shelf — What the market already sells</h1>
+          <p>Jumia Nigeria product shelf for Hisense and Haier / Haier Thermocool. Products = deduplicated Products sheet; raw listings are not treated as valid competitor products.</p>
+        </div>
+
+        <div class="kpi-grid six" id="shelfKpi"></div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>Brand Comparison</h2>
+            <span class="hint">Products, price level, spec coverage, ratings and comments</span>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Brand snapshot</h3><span class="sub">Jumia Products · deduplicated</span></div>
+            <div class="table-wrap"><table class="data" id="brandTable"></table></div>
+          </div>
+          <div class="grid-2" style="margin-top:14px">
+            <div class="card">
+              <div class="card-head"><h3>Median price by brand</h3><span class="sub">NGN</span></div>
+              <div class="card-body"><div id="brandPriceChart" class="chart"></div></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Jumia review rating distribution</h3><span class="sub">unique reviews</span></div>
+              <div class="card-body"><div id="ratingChart" class="chart"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>Spec Comparison</h2>
+            <span class="hint">Product count, median price, ratings and comments are different metrics</span>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>TV by size</h3><span class="sub">Jumia Products · inch</span></div>
+            <div class="table-wrap"><table class="data" id="sizeTable"></table></div>
+          </div>
+          <div class="card" style="margin-top:14px">
+            <div class="card-head"><h3>AC by capacity</h3><span class="sub">Jumia Products · HP</span></div>
+            <div class="table-wrap"><table class="data" id="hpTable"></table></div>
+          </div>
+          <div class="grid-2" style="margin-top:14px">
+            <div class="card">
+              <div class="card-head"><h3>TV size ladder</h3><span class="sub">products vs median price</span></div>
+              <div class="card-body"><div id="sizeChart" class="chart"></div></div>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>AC capacity ladder</h3><span class="sub">products vs median price</span></div>
+              <div class="card-body"><div id="hpChart" class="chart"></div></div>
+            </div>
+          </div>
+          <div class="note" id="specNote"></div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>Product List</h2>
+            <span class="hint" id="prodHint"></span>
+          </div>
+          <div class="card">
+            <div class="filter-bar">
+              <select class="sel" id="pCat"></select>
+              <select class="sel" id="pBrand"></select>
+              <select class="sel" id="pSpec"></select>
+              <input class="inp grow" id="pKw" placeholder="Search product name / model..." />
+              <select class="sel" id="pSort">
+                <option value="ratings">Sort: verified ratings</option>
+                <option value="price-asc">Sort: price low → high</option>
+                <option value="price-desc">Sort: price high → low</option>
+                <option value="rating">Sort: rating</option>
+              </select>
+              <button class="btn sm" id="pReset">Reset</button>
+            </div>
+            <div class="card-body">
+              <div class="prod-grid" id="prodGrid"></div>
+            </div>
+            <div class="pager" id="prodPager"></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="section-head">
+            <h2>Competitor Reviews</h2>
+            <span class="hint" id="revHint"></span>
+          </div>
+          <div class="card">
+            <div class="filter-bar">
+              <select class="sel" id="rCat"></select>
+              <select class="sel" id="rBrand"></select>
+              <select class="sel" id="rRating"></select>
+              <input class="inp grow" id="rKw" placeholder="Search review text..." />
+              <button class="btn sm" id="rReset">Reset</button>
+            </div>
+            <div id="revList"></div>
+            <div class="pager" id="revPager"></div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- drawer -->
+<div class="drawer-mask" id="drawerMask"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <div>
+      <h3 id="dTitle">—</h3>
+      <div class="zh" id="dZh"></div>
+    </div>
+    <button class="drawer-close" id="drawerClose">×</button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+
+<script src="js/vendor/echarts.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/filters.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
